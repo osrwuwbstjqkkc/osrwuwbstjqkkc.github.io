@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花传媒_武汉短视频拍摄_品牌宣传片制作</title>
+<meta name="description" content="樱花传媒是武汉本土影像品牌，专注短视频拍摄、品牌宣传片制作与内容营销，提供从策划到投放的一站式创意服务。">
+<meta name="keywords" content="樱花传媒,武汉短视频拍摄,品牌宣传片制作,内容营销,影视广告">
+<meta name="theme-color" content="#c83c68">
+<meta property="og:title" content="樱花传媒_武汉短视频拍摄_品牌宣传片制作">
+<meta property="og:description" content="樱花传媒是武汉本土影像品牌，专注短视频拍摄、品牌宣传片制作与内容营销。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --rose:#c83c68;
+  --rose-deep:#9c2649;
+  --rose-soft:#f7dde6;
+  --ink:#22232b;
+  --ink-2:#4a4c58;
+  --ink-3:#787b88;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --line:#ecdde3;
+  --shadow:0 12px 34px rgba(124,33,62,.10);
+  --radius:18px;
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--rose-deep);background:var(--rose-soft);padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--rose-deep);letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:12px;background:linear-gradient(140deg,var(--rose),#f08fa8);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;box-shadow:0 6px 16px rgba(200,60,104,.35);
+}
+.nav{display:flex;align-items:center;gap:1.4rem;}
+.nav a{
+  position:relative;font-size:.94rem;color:var(--ink-2);padding:.3rem 0;transition:color .25s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--rose);transition:right .28s ease;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--rose-deep);}
+.nav a:hover::after,.nav a:focus-visible::after{right:0;}
+.nav a:focus-visible{outline:2px solid var(--rose);outline-offset:4px;border-radius:4px;}
+.header-cta{
+  display:inline-block;background:var(--rose);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--rose-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(200,60,104,.32);}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:12px;padding:.4rem .6rem;cursor:pointer;color:var(--ink);
+}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fff 0%,#fdf1f5 55%,#f9e3ec 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,60,104,.18),transparent 68%);top:-90px;right:-70px;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--rose);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--rose);color:#fff;box-shadow:0 10px 24px rgba(200,60,104,.28);}
+.btn-primary:hover{background:var(--rose-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--rose-deep);border-color:var(--rose-soft);}
+.btn-ghost:hover{background:var(--rose-soft);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--rose-deep);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-3);}
+
+/* section basics */
+.section{padding:3.4rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+.section-head p{margin-bottom:0;}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0c9d6;}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--ink);}
+.card p{font-size:.9rem;margin-bottom:.9rem;}
+.tagline{font-size:.78rem;color:var(--rose-deep);background:var(--rose-soft);border-radius:999px;padding:.2rem .7rem;display:inline-block;}
+.icon-badge{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,var(--rose-soft),#fdf2f6);color:var(--rose-deep);font-size:1.15rem;font-weight:700;
+}
+
+/* filter + works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.85rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--rose);color:var(--rose-deep);}
+.chip[aria-pressed="true"],.chip.active{background:var(--rose);color:#fff;border-color:var(--rose);}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.work figure{margin:0;overflow:hidden;}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.work:hover img{transform:scale(1.06);}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.work-body h3{font-size:1rem;margin:0;}
+.work-body p{font-size:.86rem;margin:0;}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.8rem;color:var(--ink-3);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--rose);color:var(--rose-deep);}
+.like-btn.liked{background:var(--rose-soft);border-color:var(--rose);color:var(--rose-deep);font-weight:600;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--rose-soft);display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.86rem;margin:0;}
+
+/* news / insights */
+.insight-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.insight{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .25s,box-shadow .25s;
+}
+.insight:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.insight time{font-size:.78rem;color:var(--rose-deep);letter-spacing:.06em;}
+.insight h3{font-size:1.04rem;margin:0;}
+.insight p{font-size:.88rem;margin:0;}
+.insight .more{
+  font-size:.85rem;color:var(--rose-deep);font-weight:600;margin-top:.4rem;background:none;border:none;padding:0;
+  cursor:pointer;text-align:left;
+}
+.insight .more:hover{text-decoration:underline;}
+.insight .extra{display:none;font-size:.86rem;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem;}
+.insight.open .extra{display:block;}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.voice{
+  background:linear-gradient(170deg,#fff,#fdf3f7);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;position:relative;
+}
+.voice::before{content:"“";position:absolute;top:.3rem;right:1.1rem;font-size:3.4rem;color:var(--rose-soft);line-height:1;font-family:Georgia,serif;}
+.voice cite{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;color:var(--rose-deep);font-weight:600;}
+.voice p{font-size:.9rem;}
+
+/* faq */
+.faq{max-width:56rem;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--rose-deep);}
+.faq-q .arrow{transition:transform .25s;color:var(--rose);font-size:.85rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.9rem;}
+.faq-a p{margin:0;}
+.faq-item.open .faq-a{display:block;}
+
+/* contact */
+.contact{
+  background:linear-gradient(150deg,#2b1f26,#3d2630 60%,#55283a);color:#fff;padding:3.4rem 0;
+}
+.contact h2{color:#fff;}
+.contact p{color:#e6d3db;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start;}
+.contact-form{display:grid;gap:.8rem;background:rgba(255,255,255,.07);padding:1.4rem;border-radius:var(--radius);border:1px solid rgba(255,255,255,.15);}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#c9b3bc;}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #f08fa8;outline-offset:1px;}
+.contact-info li{margin-bottom:.7rem;color:#e6d3db;font-size:.92rem;}
+.contact-info strong{color:#fff;display:block;font-size:.8rem;letter-spacing:.08em;}
+
+/* footer */
+.site-footer{background:#241a1f;color:#c9b8c0;padding:2.4rem 0 1.6rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;padding-bottom:1.4rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer a:hover{color:#f08fa8;}
+.footer-bottom{padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#a8929c;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--rose);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:0 10px 24px rgba(200,60,104,.36);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--rose-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#2b1f26;color:#fff;
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;visibility:hidden;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.copy-link{background:none;border:none;color:var(--rose-deep);font-size:.82rem;cursor:pointer;padding:0;font-weight:600;}
+.copy-link:hover{text-decoration:underline;}
+
+@media (max-width:1024px){
+  .hero-grid{gap:1.8rem;}
+  .works-grid,.grid-3,.voices{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:0 5%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:340px;padding:.6rem 5% 1rem;}
+  .nav a{width:100%;padding:.7rem 0;border-bottom:1px solid #f5ecef;}
+  .burger{display:block;}
+  .header-cta{display:none;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .works-grid,.grid-3,.voices,.insight-list,.contact-grid,.footer-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="樱花传媒首页">
+      <span class="logo-mark" aria-hidden="true">樱</span>
+      樱花传媒
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#services">服务能力</a>
+      <a href="#works">代表作品</a>
+      <a href="#process">合作流程</a>
+      <a href="#insights">行业洞察</a>
+      <a href="#voices">客户评价</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <a class="header-cta" href="#contact">预约方案沟通</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">武汉本土影像品牌</span>
+        <h1 id="hero-title">樱花传媒，用镜头讲好<em>品牌故事</em></h1>
+        <p class="lead">樱花传媒是一家扎根武汉的内容创作团队，专注武汉短视频拍摄、品牌宣传片制作与全域内容营销。从创意脚本、现场摄制到后期调色与多渠道投放，我们把每一次拍摄都做成可以长期使用的品牌资产。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">获取拍摄报价</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9年</strong><span>影像创作经验</span></div>
+          <div><strong>680+</strong><span>累计交付项目</span></div>
+          <div><strong>46人</strong><span>自有制作团队</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80"
+             alt="樱花传媒摄制组在武汉江景场地架设电影机进行品牌宣传片拍摄" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务能力</span>
+        <h2 id="services-title">从一支短片，到一套内容体系</h2>
+        <p>樱花传媒希望解决的从来不只是“拍一条片子”，而是帮助企业在注意力稀缺的时代，持续产出稳定、专业、能转化的影像内容。以下四类服务覆盖了绝大多数客户的真实需求，也正是武汉短视频拍摄与品牌宣传片制作中最常被问到的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">影</div>
+          <h3>品牌宣传片制作</h3>
+          <p>面向企业形象、招商路演与周年庆的品牌宣传片，樱花传媒会先梳理品牌的核心价值与关键故事节点，再用电影级的摄影机位、灯光与声音设计，把抽象理念转译成可被记住的画面。</p>
+          <span class="tagline">企业形象 · 招商路演</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">短</div>
+          <h3>短视频拍摄与投放</h3>
+          <p>针对抖音、视频号与小红书等平台，樱花传媒提供从选题策划、分镜拆解到成片输出的全流程短视频服务，并配合投放数据调整节奏、时长与封面设计，让内容真正跑得起来。</p>
+          <span class="tagline">抖音 · 视频号</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">纪</div>
+          <h3>活动纪实与直播</h3>
+          <p>发布会、开业典礼、行业峰会与技术论坛，樱花传媒可同时派出机位组与导播组，完成多机位纪实剪辑与现场直播推流，保证重要时刻一次记录、多点分发。</p>
+          <span class="tagline">发布会 · 峰会直播</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">人</div>
+          <h3>人物访谈与创始人IP</h3>
+          <p>人物访谈是樱花传媒擅长的方向。围绕创始人的经历、行业判断与生活方式，团队会用访谈加场景跟拍的方式，塑造有温度、可信赖的个人形象，累计服务超过百位企业主。</p>
+          <span class="tagline">访谈 · 创始人IP</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">修</div>
+          <h3>后期制作与调色包装</h3>
+          <p>剪辑、调色、达芬奇套底、动态图形与音效混音均可独立承接。樱花传媒后期组支持多版本输出，能按横屏、竖屏与超短视频口径同步交付，适配不同媒介的观看习惯。</p>
+          <span class="tagline">剪辑 · 调色 · 包装</span>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">策</div>
+          <h3>内容营销策划</h3>
+          <p>当客户已有内容但缺少方向时，樱花传媒会介入到选题规划与账号策略层面，输出季度内容日历、拍摄排期与素材复用方案，让影像投入转化为可持续的内容资产。</p>
+          <span class="tagline">策略 · 内容日历</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="works-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">代表作品</span>
+        <h2 id="works-title">近两年部分交付案例</h2>
+        <p>点击分类可筛选樱花传媒在不同行业方向的作品，作品标题与说明均来自真实项目整理，供合作前评估团队的风格与执行能力。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌宣传片</button>
+        <button class="chip" data-filter="short" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">人物纪实</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动直播</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒团队为光谷科技企业拍摄品牌宣传片的办公场景" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>光谷智造·品牌形象片</h3>
+            <p>三天拍摄周期，梳理研发、产线与人才三条线索，成片用于企业年度发布会开场。</p>
+            <div class="work-meta">
+              <span>品牌宣传片</span>
+              <button class="like-btn" data-base="128"><span aria-hidden="true">♥</span> <span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒在江汉路商圈为茶饮品牌拍摄竖屏短视频" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>江汉路茶饮·门店短视频</h3>
+            <p>一次进店拍摄产出十二条竖屏内容，覆盖产品特写、探店视角与员工出镜三类脚本。</p>
+            <div class="work-meta">
+              <span>短视频</span>
+              <button class="like-btn" data-base="96"><span aria-hidden="true">♥</span> <span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒为制造业创始人拍摄的人物访谈纪实短片" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>制造 Founder·人物访谈</h3>
+            <p>以访谈为主线穿插车间跟拍，塑造有细节、有温度的制造业创业者形象。</p>
+            <div class="work-meta">
+              <span>人物纪实</span>
+              <button class="like-btn" data-base="74"><span aria-hidden="true">♥</span> <span class="count">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="event">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒在三机位直播行业峰会现场搭建导播台" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>东湖峰会·三机位直播</h3>
+            <p>六小时连续直播，导播、收音与字幕组同步值守，同步输出纪实剪辑版本。</p>
+            <div class="work-meta">
+              <span>活动直播</span>
+              <button class="like-btn" data-base="153"><span aria-hidden="true">♥</span> <span class="count">153</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="brand">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒拍摄文旅景区品牌宣传片的户外取景画面" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>武昌江滩·文旅品牌片</h3>
+            <p>以四季为结构拍摄城市漫步序列，配合航拍与延时，呈现武汉滨江生活质感。</p>
+            <div class="work-meta">
+              <span>品牌宣传片</span>
+              <button class="like-btn" data-base="112"><span aria-hidden="true">♥</span> <span class="count">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80"
+                 alt="樱花传媒为本地教育机构拍摄课堂互动短视频" width="800" height="500" loading="lazy">
+          </figure>
+          <div class="work-body">
+            <h3>武昌教育·课堂短视频</h3>
+            <p>以真实课堂代替摆拍，交付一组可长期复用的招生阶段短视频素材包。</p>
+            <div class="work-meta">
+              <span>短视频</span>
+              <button class="like-btn" data-base="88"><span aria-hidden="true">♥</span> <span class="count">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="process-title">四步完成一次可靠的影像交付</h2>
+        <p>樱花传媒把复杂的拍摄流程拆成四个清晰节点，每个节点都有明确交付物与确认动作，避免沟通反复，也方便客户内部立项与验收。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求诊断</h3>
+          <p>了解品牌定位、传播目标与投放渠道，判断这次拍摄该做品牌片、短视频还是两者并行，输出一页式需求简报。</p>
+        </article>
+        <article class="step">
+          <h3>创意脚本</h3>
+          <p>提供分镜脚本与视觉参考，包含景别、机位、时长与字幕节奏，确认后再进入拍摄筹备，减少现场返工。</p>
+        </article>
+        <article class="step">
+          <h3>摄制执行</h3>
+          <p>制片统筹场地、演员、道具与设备，现场设监视器实时回看，重要镜头当场判定合格，保障进度与质量。</p>
+        </article>
+        <article class="step">
+          <h3>后期交付</h3>
+          <p>完成剪辑、调色、包装与混音，支持两轮修改，按平台规格输出多版本文件，并交付素材工程备份。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights" aria-labelledby="insights-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业洞察</span>
+        <h2 id="insights-title">樱花传媒的内容观察</h2>
+        <p>来自拍摄一线的经验沉淀，也是许多客户在立项前最关心的几个问题。点击“展开阅读”查看完整解析。</p>
+      </div>
+      <div class="insight-list">
+        <article class="insight">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>企业宣传片为什么越来越短</h3>
+          <p>从三分钟到六十秒，企业宣传片的长度压缩并不是偷工减料，而是传播场景发生了根本变化。</p>
+          <button class="more" aria-expanded="false">展开阅读</button>
+          <div class="extra"><p>樱花传媒在近两年的项目复盘中发现，超过八成的企业片最终会在手机端被完整看完的时长集中在六十秒以内。因此更合理的做法是先立一个六十秒主片，再围绕主片拆出三到五支十五秒切片，分别用于官网首屏、社交账号与展会循环播放。这样一支片子的预算可以覆盖多个使用场景，单位成本明显下降，这也是我们在方案中常常建议客户采用的组合策略。</p></div>
+        </article>
+        <article class="insight">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>武汉本地拍摄的场地与季节取舍</h3>
+          <p>长江、东湖与城市街区构成了武汉独有的画面基底，但天气与光线同样需要被写进拍摄计划。</p>
+          <button class="more" aria-expanded="false">展开阅读</button>
+          <div class="extra"><p>春季的多云散射光适合人物访谈，画面柔和、肤色干净；夏季日照强，室外拍摄需要避开正午并准备减光滤镜；秋季光线通透，是航拍与滨江场景的窗口期。樱花传媒在排期时会预留一天的天气备用时间，并把可替换的室内场景提前备好，确保交片时间不被天气打断。</p></div>
+        </article>
+        <article class="insight">
+          <time datetime="2026-09-24">2026-09-24</time>
+          <h3>创始人出镜的十条实用建议</h3>
+          <p>很多人担心自己在镜头前不自然，其实问题不在表达，而在准备方式。</p>
+          <button class="more" aria-expanded="false">展开阅读</button>
+          <div class="extra"><p>不必背稿，把要讲的三个要点写在纸上放在镜头旁即可；坐姿略微前倾，视线落在镜头与提问者之间；语速比日常慢一成，回答控制在九十秒内。樱花传媒的访谈拍摄通常先做十分钟闲聊开机，让受访者适应镜头，再进入正式访谈环节，成片中使用的往往正是这种松弛状态下的表达。</p></div>
+        </article>
+        <article class="insight">
+          <time datetime="2026-08-12">2026-08-12</time>
+          <h3>一次拍摄如何复用出三倍素材</h3>
+          <p>拍摄前多写三份拆解，拍摄时多留两分钟的静帧，后期就能多出大量可复用素材。</p>
+          <button class="more" aria-expanded="false">展开阅读</button>
+          <div class="extra"><p>我们建议在同一个场景里同时拍摄横屏主片、竖屏短视频与静帧图片，机位调整的成本远低于重新约场。樱花传媒在执行时会额外安排一名摄影助理负责静帧与空镜，这些素材在后续海报、官网与公众号排版中反复使用，降低了客户对外采购图片的比例。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">客户评价</span>
+        <h2 id="voices-title">合作过的人怎么说</h2>
+        <p>来自制造、消费、教育与文旅等行业的反馈，是樱花传媒持续迭代流程的依据。</p>
+      </div>
+      <div class="voices">
+        <blockquote class="voice">
+          <p>第一次合作就感受到樱花传媒在脚本阶段的严谨，分镜确认之后现场几乎没有反复，三天拍完的素材量足够我们用了半年。</p>
+          <cite>某装备制造企业 市场负责人</cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>门店短视频最怕拍得像硬广，樱花传媒坚持用真实店员出镜，评论区的互动明显比之前找的外包团队好很多。</p>
+          <cite>连锁茶饮品牌 运营负责人</cite>
+        </blockquote>
+        <blockquote class="voice">
+          <p>峰会的三机位直播当天没有掉线，导播切换也很专业，会后拿到纪实剪辑版本，省了我们自己再做记录片的功夫。</p>
+          <cite>行业峰会主办方 项目总监</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于拍摄，你可能想先了解这些</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌宣传片的制作周期一般需要多久？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>常规品牌宣传片从需求确认到终版交付约需四到六周，其中前期策划与脚本约一周，拍摄一到三天，后期两到三周。若遇到节点紧急，樱花传媒可启用加急排期，但会提前告知可压缩的环节与对成片的影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只在本地拍摄，还是可以到外地取景？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>樱花传媒以武汉为主要拍摄基地，同时支持省内及跨省取景。外地项目会在报价中单列交通与住宿成本，并提前一天进场勘景，确保正式拍摄日的时间安排合理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修改次数如何计算？超出部分怎么处理？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>交付方案默认包含两轮修改，覆盖剪辑节奏、字幕文案与调色方向。超出两轮的调整按小时计费，樱花传媒会在第二轮结束后给出费用预估，由客户确认后再执行，避免预算失控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄素材的版权与使用权归谁？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>成片的商业使用权归客户所有，可用于投放与发行；樱花传媒保留将成片用于案例展示的权利，涉及保密项目会在合同中明确约定不予对外展示。原始素材的交付与留存方式也会在合同中写明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频是否需要长期合作才能保证效果？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>单条视频更多解决内容有无的问题，长期合作才能积累账号的稳定调性与素材复用基础。樱花传媒通常建议客户以月度或季度为单位合作，按月输出拍摄计划，并根据数据反馈调整选题方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding:0;" aria-labelledby="contact-title">
+    <div class="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#f7c8d6;">联系我们</span>
+          <h2 id="contact-title">聊聊你的下一次拍摄</h2>
+          <p>留下需求与预算区间，樱花传媒会在一个工作日内回复初步方案与档期建议。也可以直接电话沟通，我们在汉口与光谷两地设有拍摄基地。</p>
+          <ul class="contact-info">
+            <li><strong>项目咨询</strong>027-8888 6612</li>
+            <li><strong>商务邮箱</strong>hello@yinghuachuanmei.example</li>
+            <li><strong>拍摄基地</strong>武汉市江汉区沿江大道 · 光谷创意产业园</li>
+            <li><strong>工作时间</strong>周一至周六 09:30—19:00</li>
+          </ul>
+          <button class="copy-link" id="copyLink">复制本页链接</button>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="text" name="industry" placeholder="行业与品牌名称" aria-label="行业与品牌名称">
+          <textarea name="need" rows="4" placeholder="想拍什么类型的内容？预算与期望上线时间" aria-label="项目需求描述"></textarea>
+          <button class="btn btn-primary" type="submit" style="justify-content:center;">提交需求</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>樱花传媒</h4>
+        <p style="color:#c9b8c0;">武汉本土影像创作团队，专注短视频拍摄与品牌宣传片制作，把品牌理念拍成可被记住的画面。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#services">品牌宣传片制作</a></li>
+          <li><a href="#services">短视频拍摄投放</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#insights">行业洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系樱花传媒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱花传媒 · 保留所有权利</span>
+      <span>武汉短视频拍摄 · 品牌宣传片制作 · 内容营销</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      works.forEach(function(w){
+        w.style.display = (f === 'all' || w.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞数字变化与状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.dataset.base, 10);
+    var countEl = btn.querySelector('.count');
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      countEl.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 洞察评论展开 */
+  document.querySelectorAll('.insight .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.insight');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开阅读';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 联系表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.querySelector('input[name="name"]');
+    if(!name.value.trim()){
+      name.focus();
+      showToast('请先填写您的称呼');
+      return;
+    }
+    showToast('需求已提交，樱花传媒将在一个工作日内联系您');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://yinghuachuanmei.example/#org",
+      "name":"樱花传媒",
+      "alternateName":"武汉樱花传媒",
+      "url":"https://yinghuachuanmei.example/",
+      "description":"樱花传媒是武汉本土影像品牌，专注短视频拍摄、品牌宣传片制作与内容营销。",
+      "areaServed":"湖北省武汉市",
+      "address":{
+        "@type":"PostalAddress",
+        "addressLocality":"武汉市",
+        "addressRegion":"湖北省",
+        "addressCountry":"CN"
+      },
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "telephone":"+86-27-88886612",
+        "contactType":"项目咨询",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://yinghuachuanmei.example/#site",
+      "url":"https://yinghuachuanmei.example/",
+      "name":"樱花传媒",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://yinghuachuanmei.example/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"品牌宣传片的制作周期一般需要多久？","acceptedAnswer":{"@type":"Answer","text":"常规品牌宣传片从需求确认到终版交付约需四到六周，含前期策划、拍摄与后期制作。"}},
+        {"@type":"Question","name":"只在本地拍摄，还是可以到外地取景？","acceptedAnswer":{"@type":"Answer","text":"樱花传媒以武汉为主要拍摄基地，同时支持省内及跨省取景。"}},
+        {"@type":"Question","name":"拍摄素材的版权与使用权归谁？","acceptedAnswer":{"@type":"Answer","text":"成片商业使用权归客户所有，樱花传媒保留案例展示权，保密项目另行约定。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
